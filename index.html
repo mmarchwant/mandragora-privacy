@@ -20,7 +20,7 @@
 <body>
 
 <h1>Mandragora — Privacy Policy</h1>
-<p class="muted">Last updated: 25 November 2026 · Applies to version 0.4.0 and later · Developer: Marchevo (Miłosz Marchwant) · Contact: marchevo.it@gmail.com</p>
+<p class="muted">Last updated: 26 December 2026 · Applies to version 0.5.0 and later · Developer: Marchevo (Miłosz Marchwant) · Contact: marchevo.it@gmail.com</p>
 
 <p>Mandragora is an offline houseplant care app. Your data stays on your device, and
 the app cannot connect to the internet. This policy explains what that means.</p>
@@ -43,27 +43,43 @@ and in your phone's app settings.</p>
 
 <h2>Backups</h2>
 <p>Android's automatic cloud backup and device-to-device transfer are <strong>switched
-off</strong> for Mandragora: your garden is not copied to your Google account. The only
-backup is the one you make yourself in Settings → Backup. That creates one file with
-your garden and photos and hands it to the app or location you choose in the system
-share sheet. Where that file goes afterwards is up to you.</p>
+off</strong> for Mandragora: your garden is not copied to your Google account. Backups
+are made only by you, in Settings → Backup, in two ways.</p>
+<ul>
+<li><strong>Manual backup</strong> creates one file with your garden and photos, which
+you either save with “Save on phone” in the system save-file window or send with
+“Share” to the app or location you choose in the system share sheet. Where that file
+goes afterwards is up to you.</li>
+<li><strong>Automatic backup</strong> is off until you turn it on. You then choose a
+folder in the system folder picker, and the app writes the same kind of file (your
+garden, photos and settings, not encrypted) into that folder at the frequency you set,
+when you open the app. The folder is on your phone or with a storage provider you
+chose (for example a cloud storage app installed on your phone). The app keeps only the
+number of newest copies you set and deletes only its own older copies in that folder.
+The app never sends these copies to us or to anyone else: it only hands the file to
+Android. If you choose a folder of a cloud storage provider, that provider handles the
+file under its own privacy policy. You can turn the feature off or choose another
+folder at any time.</li>
+</ul>
 
 <h2>Garden sharing</h2>
-<p>You can share a list of your plants with someone as a file. This happens only
-when you ask for it, and the file goes only where you send it. Nothing is uploaded.</p>
+<p>You can share a list of your plants with someone as a file or as a QR code shown
+on your screen. This happens only when you ask for it, and the file goes only where
+you send it. The plant sitter list (text) and a cutting's story (text with photos)
+leave the app only through the system share sheet, when you ask for it. To import a
+garden from a QR code, the app reads the code with the camera on your device; the
+camera image is not saved and nothing is sent anywhere. Nothing is uploaded.</p>
 
 <h2>Permissions</h2>
 <ul>
 <li><strong>Camera</strong> — to take a photo of a plant or a cutting. Used only
-when you start it.</li>
+when you start it. The camera is optional: you can also pick a photo from your
+gallery, and the app does not need access to your shared storage (it uses the
+system file picker).</li>
 <li><strong>Notifications</strong> — to show care reminders.</li>
 <li><strong>Run at start-up</strong> — to restore your scheduled reminders after the
 phone restarts.</li>
 <li><strong>Vibration</strong> — for reminders and touch feedback.</li>
-<li><strong>Storage (Android 9 and older for saving, Android 12 and older for
-reading)</strong> — to read a photo or a backup file you pick, and to save a photo you
-take. On newer Android versions the system file picker is used and this permission
-has no effect.</li>
 <li><strong>Background work (wake lock, foreground service)</strong> — declared by
 Android's background-work library (WorkManager) bundled with the app, which runs
 short tasks on the device.</li>
@@ -87,7 +103,8 @@ anyone, including children.</p>
 <h2>Data deletion</h2>
 <p>All data lives on your device. You can delete individual items in the app, or
 uninstall the app, which removes all of its data from the phone. Backup or sharing
-files you created and saved elsewhere are yours to delete.</p>
+files you created and saved elsewhere, including copies the automatic backup wrote to
+the folder you chose, are yours to delete.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, the updated version will be posted at this URL with a new
@@ -99,7 +116,7 @@ files you created and saved elsewhere are yours to delete.</p>
 <hr>
 
 <h1>Mandragora — Polityka prywatności</h1>
-<p class="muted">Ostatnia aktualizacja: 25 listopada 2026 · Dotyczy wersji 0.4.0 i nowszych · Wydawca: Marchevo (Miłosz Marchwant) · Kontakt: marchevo.it@gmail.com</p>
+<p class="muted">Ostatnia aktualizacja: 26 grudnia 2026 · Dotyczy wersji 0.5.0 i nowszych · Wydawca: Marchevo (Miłosz Marchwant) · Kontakt: marchevo.it@gmail.com</p>
 
 <p>Mandragora to aplikacja do pielęgnacji roślin domowych działająca offline. Twoje
 dane zostają na Twoim urządzeniu, a aplikacja nie może łączyć się z internetem.</p>
@@ -124,27 +141,42 @@ Google Play i w ustawieniach aplikacji w telefonie.</p>
 <h2>Kopie zapasowe</h2>
 <p>Automatyczna kopia Androida w chmurze i przenoszenie danych między urządzeniami są
 dla Mandragory <strong>wyłączone</strong>: Twój ogród nie jest kopiowany na konto
-Google. Jedyna kopia to ta, którą tworzysz samodzielnie w Ustawienia → Kopia
-zapasowa. Powstaje wtedy jeden plik z ogrodem i zdjęciami, który trafia do aplikacji
-lub miejsca wybranego przez Ciebie w systemowym oknie udostępniania. O dalszym losie
-tego pliku decydujesz Ty.</p>
+Google. Kopie tworzysz tylko Ty, w Ustawienia → Kopia zapasowa, na dwa sposoby.</p>
+<ul>
+<li><strong>Kopia ręczna</strong> tworzy jeden plik z ogrodem i zdjęciami, który
+zapisujesz opcją „Zapisz na telefonie” w systemowym oknie zapisu pliku albo wysyłasz
+opcją „Udostępnij” do aplikacji lub miejsca wybranego przez Ciebie w systemowym oknie
+udostępniania. O dalszym losie tego pliku decydujesz Ty.</li>
+<li><strong>Kopia automatyczna</strong> jest wyłączona, dopóki jej nie włączysz.
+Wybierasz wtedy folder w systemowym oknie wyboru folderu, a aplikacja zapisuje w nim
+taki sam plik (z ogrodem, zdjęciami i ustawieniami, bez szyfrowania) z ustawioną
+przez Ciebie częstotliwością, przy otwarciu aplikacji. Folder znajduje się na Twoim
+telefonie albo u dostawcy pamięci, którego wybrałeś(-aś) (na przykład w aplikacji
+chmury zainstalowanej na telefonie). Aplikacja zachowuje tylko ustawioną liczbę
+najnowszych kopii i usuwa wyłącznie własne starsze kopie w tym folderze. Aplikacja nigdy
+nie wysyła tych kopii do nas ani do nikogo innego: przekazuje plik tylko Androidowi.
+Jeśli wybierzesz folder dostawcy chmury, ten dostawca obsługuje plik zgodnie z własną
+polityką prywatności. Funkcję możesz wyłączyć lub zmienić folder w każdej chwili.</li>
+</ul>
 
 <h2>Udostępnianie ogrodu</h2>
-<p>Listę swoich roślin możesz udostępnić komuś jako plik. Dzieje się to tylko na
-Twoje życzenie, a plik trafia tylko tam, gdzie go wyślesz. Nic nie jest wysyłane.</p>
+<p>Listę swoich roślin możesz udostępnić komuś jako plik albo jako kod QR wyświetlony
+na ekranie. Dzieje się to tylko na Twoje życzenie, a plik trafia tylko tam, gdzie go
+wyślesz. Lista dla opiekuna (tekst) i historia sadzonki (tekst ze zdjęciami)
+wychodzą z aplikacji tylko przez systemowe okno udostępniania, na Twoje życzenie. Przy
+imporcie ogrodu z kodu QR aplikacja odczytuje kod aparatem na Twoim urządzeniu; obraz
+z aparatu nie jest zapisywany ani nigdzie wysyłany. Nic nie jest wysyłane.</p>
 
 <h2>Uprawnienia</h2>
 <ul>
 <li><strong>Aparat</strong> — żeby zrobić zdjęcie rośliny lub sadzonki. Używany tylko
-wtedy, gdy ją uruchomisz.</li>
+wtedy, gdy ją uruchomisz. Aparat jest opcjonalny: zdjęcie możesz też wybrać z
+galerii, a aplikacja nie potrzebuje dostępu do pamięci współdzielonej (korzysta z
+systemowego okna wyboru plików).</li>
 <li><strong>Powiadomienia</strong> — żeby pokazywać przypomnienia o pielęgnacji.</li>
 <li><strong>Uruchamianie przy starcie</strong> — żeby przywrócić zaplanowane
 przypomnienia po ponownym uruchomieniu telefonu.</li>
 <li><strong>Wibracje</strong> — przy przypomnieniach i reakcji na dotyk.</li>
-<li><strong>Pamięć (zapis: Android 9 i starsze, odczyt: Android 12 i starsze)</strong> —
-żeby odczytać wybrane przez Ciebie zdjęcie lub plik kopii i zapisać zrobione zdjęcie.
-Na nowszych wersjach Androida używane jest systemowe okno wyboru plików, a to
-uprawnienie nie ma znaczenia.</li>
 <li><strong>Praca w tle (blokada wybudzenia, usługa pierwszoplanowa)</strong> —
 deklarowana przez dołączoną do aplikacji bibliotekę Androida do pracy w tle (WorkManager),
 która wykonuje krótkie zadania na urządzeniu.</li>
@@ -167,7 +199,8 @@ tym od dzieci.</p>
 <h2>Usuwanie danych</h2>
 <p>Wszystkie dane znajdują się na Twoim urządzeniu. Możesz usuwać poszczególne pozycje
 w aplikacji albo odinstalować aplikację, co usuwa z telefonu wszystkie jej dane. Pliki
-kopii lub udostępniania, które samodzielnie zapisałeś(-aś) gdzie indziej, usuwasz
+kopii lub udostępniania, które samodzielnie zapisałeś(-aś) gdzie indziej, w tym
+kopie zapisane przez kopię automatyczną w wybranym przez Ciebie folderze, usuwasz
 samodzielnie.</p>
 
 <h2>Zmiany w polityce</h2>
